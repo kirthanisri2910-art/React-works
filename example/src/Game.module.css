@@ -1,0 +1,83 @@
+.container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #022ff8, #8002ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.card {
+  background: white;
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  width: 350px;
+}
+
+.title {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.input {
+  padding: 10px;
+  width: 80%;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  outline: none;
+  margin-bottom: 15px;
+}
+
+.input:focus {
+  border-color: #7a02f2;
+}
+
+.button {
+  background: #8005fc;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  margin: 5px;
+  transition: 0.3s;
+}
+
+.button:hover {
+  background: #5a3d9c;
+}
+
+.button:disabled {
+  background: #bbb;
+  cursor: not-allowed;
+}
+
+.result {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.score {
+  color: #555;
+}
+
+.retry {
+  background:#1e7e34;
+}
+
+.retry:hover {
+  background: #1e7e34;
+}
+
+.linkBtn {
+  background: #17a2b8;
+}
+
+.linkBtn:hover {
+  background: #117a8b;
+}
